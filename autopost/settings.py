@@ -24,11 +24,7 @@ ENABLED = _bool("AUTOPOST_ENABLED", True)
 # A normal bot cannot read channels it does not own, so a user account is
 # needed. Create one with:  python3 generate_session.py
 SESSION_STRING = (
-    os.environ.get("AUTOPOST_SESSION") or os.environ.get("SESSION_STRING") or "BQHk6fEAaJrKoaJB_BVcYWP8xuSSJsz4M8VeMJmpNICBeH9xXhFoZoNba1gQEydUerYD_OJAyiyYrvVp21dYeTX
-AtPf7QhAMZ-ztngiVa22BFFOkswE662EuKtKM2OqaSVugtgfRX2fJDNZpksyNTLxTLqwisRk8pm0VeFjkAZRODT
-LG9wp8BKDbNy3EwKp6ffFBO8AqIKk2zGCAFJu9Xk4XZBof3BrqV5aJCHW7qek6xXHyg-9n9poL7wzD0c4chtijc
-Zhhl21WY5tDm8XYlJbj-PMdsfWXoclsvrnOjxWmsBJdmZrms1mGw-1RjUngZv07nrvjSo6qnLKhP1xRoLPSu8sz
-VwAAAAGP3Z-vAA"
+    os.environ.get("AUTOPOST_SESSION") or os.environ.get("BQHk6fEAaJrKoaJB_BVcYWP8xuSSJsz4M8VeMJmpNICBeH9xXhFoZoNba1gQEydUerYD_OJAyiyYrvVp21dYeTXAtPf7QhAMZ-ztngiVa22BFFOkswE662EuKtKM2OqaSVugtgfRX2fJDNZpksyNTLxTLqwisRk8pm0VeFjkAZRODTLG9wp8BKDbNy3EwKp6ffFBO8AqIKk2zGCAFJu9Xk4XZBof3BrqV5aJCHW7qek6xXHyg-9n9poL7wzD0c4chtijcZhhl21WY5tDm8XYlJbj-PMdsfWXoclsvrnOjxWmsBJdmZrms1mGw-1RjUngZv07nrvjSo6qnLKhP1xRoLPSu8szVwAAAAGP3Z-vAA") or "BQHk6fEAaJrKoaJB_BVcYWP8xuSSJsz4M8VeMJmpNICBeH9xXhFoZoNba1gQEydUerYD_OJAyiyYrvVp21dYeTXAtPf7QhAMZ-ztngiVa22BFFOkswE662EuKtKM2OqaSVugtgfRX2fJDNZpksyNTLxTLqwisRk8pm0VeFjkAZRODTLG9wp8BKDbNy3EwKp6ffFBO8AqIKk2zGCAFJu9Xk4XZBof3BrqV5aJCHW7qek6xXHyg-9n9poL7wzD0c4chtijcZhhl21WY5tDm8XYlJbj-PMdsfWXoclsvrnOjxWmsBJdmZrms1mGw-1RjUngZv07nrvjSo6qnLKhP1xRoLPSu8szVwAAAAGP3Z-vAA"
 ).strip()
 
 # Optional starting list of target channels (usernames, links or -100 ids),
